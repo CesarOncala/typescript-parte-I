@@ -1,11 +1,15 @@
+// import msgView = Views.msgView
+// import negociacoesView = Views.negociacoesView
+
 class ngcController {
+ 
 
     private _date: HTMLInputElement;
     private _qtd: HTMLInputElement;
     private _value: HTMLInputElement;
     private _ngcoes = new negociacoes();
-    private _msgs = new msgView("[data-content='mensagemView']");
-    private _template = new negociacoesView("[data-content='tableContent']");
+    private _msgs = new Views.msgView("[data-content='mensagemView']");
+    private _template = new Views.negociacoesView("[data-content='tableContent']");
 
 
     constructor() {

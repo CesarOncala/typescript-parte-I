@@ -12,7 +12,7 @@ class negociacao{
  // Versão mais resumida
     // constructor(
     //     private _data: Date, 
-    //     private _quantidade: number,  
+    //     private _quantidade: number,   
     //     private _valor: number) {}
 
  

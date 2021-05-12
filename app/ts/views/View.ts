@@ -1,20 +1,22 @@
 //declare var $: any;
 // private _content: any;
 
-abstract class View<T> {
+namespace Views {
+   export abstract class View<T> {
 
-    private _content: JQuery;
+        private _content: JQuery;
 
-    constructor(selector: string) {
-        this._content = $(selector);
-    }
+        constructor(selector: string) {
+            this._content = $(selector);
+        }
 
-    setTemplate(obj: T): void {
-        this._content.html(this.getTemplate(obj));
-    }
+        setTemplate(obj: T): void {
+            this._content.html(this.getTemplate(obj));
+        }
 
-     abstract getTemplate(obj: T): string;
+        abstract getTemplate(obj: T): string;
 
 
 
-}
+    } 
+} 

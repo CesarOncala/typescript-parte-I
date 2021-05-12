@@ -1,6 +1,8 @@
-class negociacoesView extends View {
-    getTemplate(ngcoes) {
-        return `
+var Views;
+(function (Views) {
+    class negociacoesView extends Views.View {
+        getTemplate(ngcoes) {
+            return `
         <table class="table table-hover table-bordered">
             <thead>
                 <tr>
@@ -11,7 +13,7 @@ class negociacoesView extends View {
                 </tr>
             </thead>
 
-            <tbody>
+            <tbody> 
                 ${ngcoes.getNegociacoes().map(o => `
                     <tr>
                         <td>${o.date.getDate()}/${o.date.getMonth() + 1}/${o.date.getFullYear()}</td>
@@ -26,5 +28,7 @@ class negociacoesView extends View {
             </tfoot>
         </table>          
         `;
+        }
     }
-}
+    Views.negociacoesView = negociacoesView;
+})(Views || (Views = {}));

@@ -10,4 +10,4 @@ getNegociacoes(): negociacao[] {
 }
 
 
-}
+} 

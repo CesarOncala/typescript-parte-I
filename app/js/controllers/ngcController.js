@@ -1,8 +1,8 @@
 class ngcController {
     constructor() {
         this._ngcoes = new negociacoes();
-        this._msgs = new msgView("[data-content='mensagemView']");
-        this._template = new negociacoesView("[data-content='tableContent']");
+        this._msgs = new Views.msgView("[data-content='mensagemView']");
+        this._template = new Views.negociacoesView("[data-content='tableContent']");
         this._date = document.querySelector('#data');
         this._qtd = document.querySelector('#quantidade');
         this._value = document.querySelector('#valor');
